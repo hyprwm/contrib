@@ -12,3 +12,5 @@ jobs:
     secrets:
       PAT: ${{ secrets.PAT }}
       CACHIX_AUTH_TOKEN: ${{ secrets.CACHIX_AUTH_TOKEN }}
+    with:
+      command: nix flake check --print-build-logs --keep-going
